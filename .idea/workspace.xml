@@ -5,88 +5,16 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="32baf71b-6dba-487c-b645-c0159c4649a1" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/petstagram.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/manage.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/accounts/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/accounts/admin.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/accounts/apps.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/accounts/migrations/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/accounts/models.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/accounts/tests.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/accounts/urls.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/accounts/views.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/asgi.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/common/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/common/admin.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/common/apps.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/common/migrations/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/common/models.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/common/tests.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/common/urls.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/common/views.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/pets/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/pets/admin.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/pets/apps.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/pets/migrations/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/pets/models.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/pets/tests.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/pets/urls.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/pets/views.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/photos/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/photos/admin.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/photos/apps.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/photos/migrations/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/photos/models.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/photos/tests.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/photos/urls.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/photos/views.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/settings.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/urls.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/petstagram/wsgi.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/css/404.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/css/home.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/css/login.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/css/petFunctions.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/css/petProfile.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/css/photoDetails.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/css/profile.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/css/profileFunctions.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/css/styles.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/images/are_you_sure_cat.gif" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/images/axolotl.jpeg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/images/dog-on-bed.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/images/dog-on-road.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/images/edit-pen-icon-6.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/images/ezgif.com-gif-maker.gif" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/images/free-30-instagram-stories-icons23_122570.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/images/icon-remove-22.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/images/logo-with-name.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/images/no_posts.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/images/person.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/images/search.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/images/user.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/images/zillow-404-page-5f3ed6a6abaa5.gif" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/templates/404.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/templates/accounts/login-page.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/templates/accounts/profile-delete-page.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/templates/accounts/profile-details-page.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/templates/accounts/profile-edit-page.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/templates/accounts/register-page.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/templates/common/home-page.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/templates/pets/pet-add-page.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/templates/pets/pet-delete-page.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/templates/pets/pet-details-page.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/templates/pets/pet-edit-page.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/templates/photos/photo-add-page.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/templates/photos/photo-details-page.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/templates/photos/photo-edit-page.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/uv.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/petstagram/pets/admin.py" beforeDir="false" afterPath="$PROJECT_DIR$/petstagram/pets/admin.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/petstagram/pets/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/petstagram/pets/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/petstagram/pets/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/petstagram/pets/views.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/petstagram/photos/admin.py" beforeDir="false" afterPath="$PROJECT_DIR$/petstagram/photos/admin.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/petstagram/photos/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/petstagram/photos/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/petstagram/photos/validators.py" beforeDir="false" afterPath="$PROJECT_DIR$/petstagram/photos/validators.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/petstagram/photos/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/petstagram/photos/views.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/uv.lock" beforeDir="false" afterPath="$PROJECT_DIR$/uv.lock" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -110,6 +38,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;str8zer0&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/str8zer0/petstagram.git&quot;,
+    &quot;accountId&quot;: &quot;c5dc8f07-c884-4c94-885d-60541c408ab7&quot;
+  }
+}</component>
   <component name="KubernetesApiPersistence">{}</component>
   <component name="KubernetesApiProvider">{
   &quot;isMigrated&quot;: true
@@ -127,43 +67,43 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Django Server.petstagram.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.OpenDjangoStructureViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "ai.playground.ignore.import.keys.banner.in.settings": "true",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "django.template.preview.state": "SHOW_EDITOR_AND_PREVIEW",
-    "git-widget-placeholder": "master",
-    "ignore.virus.scanning.warn.message": "true",
-    "junie.onboarding.icon.badge.shown": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "editor.reader.mode",
-    "to.speed.mode.migration.done": "true",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Django Server.petstagram.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.OpenDjangoStructureViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;ai.playground.ignore.import.keys.banner.in.settings&quot;: &quot;true&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;django.template.preview.state&quot;: &quot;SHOW_EDITOR_AND_PREVIEW&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;editor.reader.mode&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   },
-  "keyToStringList": {
-    "DatabaseDriversLRU": [
-      "postgresql"
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;postgresql&quot;
     ]
   }
-}]]></component>
+}</component>
   <component name="RecapSpentCounter">
     <option name="endsOfQuotaMs" value="1770228026482" />
-    <option name="spentUsd" value="0.0235155" />
+    <option name="spentUsd" value="0.07460435" />
   </component>
   <component name="RecapUselessUpdatesCounter">
-    <option name="suspendCountdown" value="9" />
+    <option name="suspendCountdown" value="5" />
   </component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
@@ -201,8 +141,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-PY-253.30387.127" />
-        <option value="bundled-python-sdk-3944b0c99280-6d6dccd035ac-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.30387.127" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-PY-253.30387.173" />
+        <option value="bundled-python-sdk-4762d8aabb82-6d6dccd035ac-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.30387.173" />
       </set>
     </attachedChunks>
   </component>
@@ -219,6 +159,8 @@
       <workItem from="1769613072229" duration="69000" />
       <workItem from="1769613146880" duration="32000" />
       <workItem from="1769613278792" duration="133000" />
+      <workItem from="1770115683710" duration="52000" />
+      <workItem from="1770115767612" duration="11438000" />
     </task>
     <servers />
   </component>
