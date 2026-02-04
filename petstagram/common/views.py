@@ -1,6 +1,26 @@
 from django.http import HttpRequest, HttpResponse
-from django.shortcuts import render
+from django.shortcuts import render, redirect
+from petstagram.common.models import Like
+from petstagram.photos.models import Photo
 
 
 def show_home_page(request: HttpRequest) -> HttpResponse:
-    return render(request, 'common/home-page.html')
+    all_photos = Photo.objects.prefetch_related('tagged_pets')
+    context = {
+        'all_photos': all_photos,
+        'page_title': 'Home'
+    }
+    return render(request, 'common/home-page.html', context)
+
+
+def like_functionality(request: HttpRequest, photo_id: int) -> HttpResponse:
+    photo = Photo.objects.get(id=photo_id)
+    liked_object = Like.objects.filter(to_photo_id=photo_id).first()
+
+    if liked_object:
+        liked_object.delete()
+    else:
+        like = Like(to_photo=photo)
+        like.save()
+
+    return redirect(request.META['HTTP_REFERER'] + f'#{photo_id}')
